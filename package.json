@@ -1,0 +1,8 @@
+{
+  "name": "codesage-miniapp",
+  "private": true,
+  "description": "Telegram Mini App: статическая страница без сборщика",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}

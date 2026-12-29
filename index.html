@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Мой проект</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  </head>
+  <body>
+    <main class="container section-tight">
+      <span class="eyebrow" id="app-mode">Открыто в браузере</span>
+      <h1 class="hero-title" id="app-title">Мой проект</h1>
+      <p class="muted" id="app-greeting">Загружаем…</p>
+
+      <section class="grid">
+        <article class="card reveal">
+          <h3>Данные пользователя</h3>
+          <p id="app-user">Приходят из Telegram: имя и id видны только внутри мессенджера.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Проверка в браузере</h3>
+          <p>В предпросмотре CodeSage это обычная страница: SDK просто не находит Telegram.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Публикация</h3>
+          <p>После push GitHub Actions выложит папку на GitHub Pages — ссылку укажете в BotFather.</p>
+        </article>
+      </section>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
